@@ -1,0 +1,63 @@
+{
+  "nodes": {
+    "mpboot-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1674363112,
+        "narHash": "sha256-8/3VEpL1K+QqX9irg0YQxwjrEHhYOF7FcgwANoSOrww=",
+        "owner": "diepthihoang",
+        "repo": "mpboot",
+        "rev": "bbf36c5f33c406fd6c7e72e203012ae7bccac505",
+        "type": "github"
+      },
+      "original": {
+        "owner": "diepthihoang",
+        "ref": "v1.2",
+        "repo": "mpboot",
+        "type": "github"
+      }
+    },
+    "mpboot-unstable-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1733274948,
+        "narHash": "sha256-5Du/Yo4qdi078zWXrfvuyX0N3+focZJgkUU/W1Sr6gg=",
+        "owner": "diepthihoang",
+        "repo": "mpboot",
+        "rev": "28648696ff3fe8dc61e47dafd3195538476384b2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "diepthihoang",
+        "repo": "mpboot",
+        "rev": "28648696ff3fe8dc61e47dafd3195538476384b2",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "mpboot-src": "mpboot-src",
+        "mpboot-unstable-src": "mpboot-unstable-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
